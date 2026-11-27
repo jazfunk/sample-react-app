@@ -1,3 +1,7 @@
+# Sample React App
+
+**Project status:** Historical deployment test. This small React app was built to try Heroku deployment and displays a random dog image from the public Dog API.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
